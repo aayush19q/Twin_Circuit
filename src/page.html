@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Twin Circuit • A linked robot puzzle</title>
+<style>/*CSS*/</style></head><body>
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="up" viewBox="0 0 24 24"><path d="M5 11L12 4L19 11M12 4V20"/></symbol>
+<symbol id="undo" viewBox="0 0 24 24"><path d="M9 4L3 10L9 16M3 10H15Q21 10 21 16Q21 21 16 21H13"/></symbol>
+<symbol id="again" viewBox="0 0 24 24"><path d="M4 4V10H10M4 10A8.6 8.6 0 1 1 5 17"/></symbol>
+<symbol id="bulb" viewBox="0 0 24 24"><path d="M9 17C9 14 5 13 5 9A7 7 0 0 1 19 9C19 13 15 14 15 17ZM10 21H14M12 16V12L10 10M12 12L14 10"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><g stroke="none" fill="currentColor"><rect x="2" y="2" width="9" height="9" rx="2"/><rect x="13" y="2" width="9" height="9" rx="2"/><rect x="2" y="13" width="9" height="9" rx="2"/><rect x="13" y="13" width="9" height="9" rx="2"/></g></symbol>
+<symbol id="speaker" viewBox="0 0 24 24"><path d="M3 9H7L12 5V19L7 15H3Z" fill="currentColor"/><path d="M16 9Q19 12 16 15M19 6Q25 12 19 18"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M3 9H7L12 5V19L7 15H3Z M16 10L21 15M21 10L16 15"/></symbol>
+<symbol id="chev" viewBox="0 0 24 24"><path d="M9 5L16 12L9 19"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="M12 2L15 8.5L22 9L17 14L18.3 21L12 17.7L5.7 21L7 14L2 9L9 8.5Z" fill="#ffcf39" stroke="#f39818" stroke-width="1.8"/></symbol>
+</defs></svg>
+<header><h1>Twin <span>Circuit</span></h1>
+<nav>
+<button aria-label="Choose level" title="Choose level" id="levels"><svg><use href="#grid"/></svg></button>
+<button id="audio"><svg><use href="#speaker"/></svg></button>
+<button aria-label="How to play" title="How to play" id="help">?</button>
+</nav></header>
+<main>
+<div id="heading"><button id="prev" aria-label="Previous level"><svg><use href="#chev"/></svg></button>
+<div><small id="number"></small><h2 id="name"></h2></div>
+<button id="next" aria-label="Next level"><svg><use href="#chev"/></svg></button></div>
+<div id="task"></div>
+<canvas id="game" aria-label="3D puzzle board. Move both robots with the arrow keys or swipe."></canvas>
+<div role="status" id="note"></div>
+<div id="score"><div><small>Moves</small><b id="moves">0</b></div><i></i><div><small>Perfect</small><b><svg><use href="#star"/></svg><span id="par"></span></b></div></div>
+<div id="tools"><button id="undo" title="Undo (Z)"><svg><use href="#undo"/></svg>Undo</button><button id="restart" title="Restart (R)"><svg><use href="#again"/></svg>Restart</button><button id="hint" class="gold" title="Hint (H)"><svg><use href="#bulb"/></svg>Hint</button></div>
+<div id="pad"><button aria-label="Up"><svg><use href="#up"/></svg></button><button aria-label="Right"><svg><use href="#up"/></svg></button><button aria-label="Down"><svg><use href="#up"/></svg></button><button aria-label="Left"><svg><use href="#up"/></svg></button></div>
+</main>
+<dialog id="dialog"><article id="content"></article></dialog>
+<!-- NOTICES --><script>/*JS*/</script></body></html>
